@@ -7729,5 +7729,15 @@
 "status": "publish",
 "tags": ["bee-all", "science", "streaks", "rationality", "milkman", "psychology", "tips"],
 "excerpt": "MAGIC_AUTO_EXTRACT"
+},{
+"slug": "pushups",
+"disqus_id": "pushups",
+"source": "doc.bmndr.co/push",
+"redirects": [],
+"date": "2026-12-08",
+"author": "bsoule",
+"status": "publish",
+"tags": ["bee-all", "rationality", "tips", "new features"],
+"excerpt": "MAGIC_AUTO_EXTRACT"
 }
 ]
