@@ -7739,5 +7739,15 @@
 "status": "publish",
 "tags": ["bee-all", "rationality", "tips", "new features"],
 "excerpt": "MAGIC_AUTO_EXTRACT"
+},{
+"slug": "fexercise",
+"disqus_id": "fexercise",
+"source": "doc.bmndr.co/fexercise",
+"redirects": [],
+"date": "2026-12-08",
+"author": "dreev",
+"status": "publish",
+"tags": ["bee-all", "rationality", "tips", "madhacks", "fitness"],
+"excerpt": "MAGIC_AUTO_EXTRACT"
 }
 ]
